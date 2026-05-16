@@ -227,3 +227,11 @@ ul a{
 .copyright{
     padding-top: 5px;
 }
+.disclaimer {
+    background-color: #fff3cd;
+    color: #111;
+    text-align: center;
+    padding: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
